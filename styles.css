@@ -1,0 +1,13 @@
+.list-group-item {
+  background-color: #4d555d;
+  border: none;
+}
+
+.list-group-item .delete {
+  color: #dc3545;
+  cursor: pointer;
+}
+
+.list-group-item .delete:hover {
+  color: #ff6b6b;
+}
